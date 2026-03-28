@@ -1,0 +1,45 @@
+body{
+    background-image: url("image/top-view-list-written-black-notebook-black-table-free-space.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.todo{
+    background-color: white;
+    width: fit-content;
+    height: fit-content;
+    padding: 2%;
+    margin-left: 60%;
+    margin-top: 10%;
+    box-shadow: 10px 10px;
+    border-radius: 10px;
+}
+.heading{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#prodname{
+    padding: 2%;
+    width: 80%;
+}
+#prodprice{
+       padding: 2%;
+    width: 80%;
+}
+#prodbrand{
+        padding: 2%;
+    width: 80%;
+}
+.head{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.btn{
+    padding: 3%;
+    width: 50%;
+    border-radius: 10px;
+    background-color: rgb(80, 80, 236);
+    color: white;
+    border-style: none;
+     transition: all 0.15s ease;
+}
+.btn:active{
+ transform: scale(0.96);
+}
